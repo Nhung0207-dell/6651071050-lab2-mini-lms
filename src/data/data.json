@@ -1,0 +1,458 @@
+[
+  {
+    "id": 1,
+    "title": "HTML5 & CSS3 từ con số 0",
+    "instructor": "Trần Minh Khoa",
+    "category": "Lập trình web",
+    "level": "Cơ bản",
+    "price": 299000,
+    "rating": 4.7,
+    "students": 5200,
+    "hours": 12,
+    "thumb": "web",
+    "description": "Nắm vững cấu trúc trang, Flexbox, Grid và tự xây dựng một trang giới thiệu hoàn chỉnh.",
+    "syllabus": [
+      "Cấu trúc HTML5 ngữ nghĩa",
+      "Box model và Flexbox",
+      "CSS Grid và thiết kế responsive",
+      "Dự án: trang giới thiệu cá nhân"
+    ]
+  },
+  {
+    "id": 2,
+    "title": "JavaScript hiện đại ES6+",
+    "instructor": "Lê Thu Hà",
+    "category": "Lập trình web",
+    "level": "Trung cấp",
+    "price": 449000,
+    "rating": 4.8,
+    "students": 4300,
+    "hours": 18,
+    "thumb": "web",
+    "description": "Làm chủ ngôn ngữ JavaScript với module, async/await, destructuring và thao tác DOM.",
+    "syllabus": [
+      "Biến, hàm và phạm vi",
+      "Mảng, đối tượng và destructuring",
+      "Promise và async/await",
+      "Dự án: ứng dụng ghi chú"
+    ]
+  },
+  {
+    "id": 3,
+    "title": "React 18 căn bản với Hooks",
+    "instructor": "Nguyễn Quốc Bảo",
+    "category": "Lập trình web",
+    "level": "Trung cấp",
+    "price": 599000,
+    "rating": 4.9,
+    "students": 3900,
+    "hours": 20,
+    "thumb": "web",
+    "description": "Xây dựng giao diện bằng component, useState, useReducer, Context và React Router.",
+    "syllabus": [
+      "Component và props",
+      "useState, useEffect, useReducer",
+      "Context API và tối ưu render",
+      "Dự án: trang danh sách có tìm kiếm"
+    ]
+  },
+  {
+    "id": 4,
+    "title": "TypeScript cho người mới",
+    "instructor": "Phạm Gia Hân",
+    "category": "Lập trình web",
+    "level": "Trung cấp",
+    "price": 399000,
+    "rating": 4.6,
+    "students": 2100,
+    "hours": 10,
+    "thumb": "web",
+    "description": "Làm quen hệ thống kiểu của TypeScript, bật strict và viết code an toàn hơn.",
+    "syllabus": [
+      "Kiểu cơ bản và interface",
+      "Generic và union type",
+      "Cấu hình tsconfig strict",
+      "Dự án: chuyển JavaScript sang TypeScript"
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Tailwind CSS thực chiến",
+    "instructor": "Võ Anh Tuấn",
+    "category": "Lập trình web",
+    "level": "Cơ bản",
+    "price": 349000,
+    "rating": 4.7,
+    "students": 1800,
+    "hours": 8,
+    "thumb": "web",
+    "description": "Thiết kế giao diện nhanh bằng utility class, dark mode và responsive breakpoint.",
+    "syllabus": [
+      "Utility-first và cấu hình",
+      "Layout với flex và grid",
+      "Dark mode và theme màu",
+      "Dự án: landing page"
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Node.js & Express xây dựng REST API",
+    "instructor": "Đặng Hải Long",
+    "category": "Lập trình web",
+    "level": "Nâng cao",
+    "price": 699000,
+    "rating": 4.5,
+    "students": 1500,
+    "hours": 22,
+    "thumb": "web",
+    "description": "Thiết kế API chuẩn REST, xác thực JWT và kết nối cơ sở dữ liệu.",
+    "syllabus": [
+      "Routing và middleware",
+      "Kết nối MongoDB",
+      "Xác thực JWT",
+      "Dự án: API quản lý công việc"
+    ]
+  },
+  {
+    "id": 7,
+    "title": "Next.js và SSR nâng cao",
+    "instructor": "Bùi Mai Anh",
+    "category": "Lập trình web",
+    "level": "Nâng cao",
+    "price": 799000,
+    "rating": 4.8,
+    "students": 1100,
+    "hours": 24,
+    "thumb": "web",
+    "description": "Render phía máy chủ, routing theo thư mục, tối ưu SEO và hiệu năng.",
+    "syllabus": [
+      "App Router và layout",
+      "Server component",
+      "Tối ưu ảnh và font",
+      "Triển khai lên Vercel"
+    ]
+  },
+  {
+    "id": 8,
+    "title": "Python cho phân tích dữ liệu",
+    "instructor": "Hoàng Thị Lan",
+    "category": "Dữ liệu & AI",
+    "level": "Cơ bản",
+    "price": 499000,
+    "rating": 4.7,
+    "students": 4700,
+    "hours": 16,
+    "thumb": "data",
+    "description": "Dùng Python, pandas và matplotlib để làm sạch và phân tích dữ liệu thực tế.",
+    "syllabus": [
+      "Cú pháp Python cơ bản",
+      "Xử lý bảng với pandas",
+      "Vẽ biểu đồ với matplotlib",
+      "Dự án: phân tích doanh thu"
+    ]
+  },
+  {
+    "id": 9,
+    "title": "SQL từ cơ bản đến nâng cao",
+    "instructor": "Trịnh Văn Đạt",
+    "category": "Dữ liệu & AI",
+    "level": "Cơ bản",
+    "price": 379000,
+    "rating": 4.6,
+    "students": 3600,
+    "hours": 14,
+    "thumb": "data",
+    "description": "Truy vấn, join, nhóm dữ liệu và tối ưu câu lệnh trên PostgreSQL.",
+    "syllabus": [
+      "SELECT và điều kiện lọc",
+      "JOIN và GROUP BY",
+      "Subquery và window function",
+      "Index và tối ưu truy vấn"
+    ]
+  },
+  {
+    "id": 10,
+    "title": "Machine Learning nhập môn",
+    "instructor": "Ngô Phương Thảo",
+    "category": "Dữ liệu & AI",
+    "level": "Trung cấp",
+    "price": 899000,
+    "rating": 4.8,
+    "students": 2900,
+    "hours": 30,
+    "thumb": "data",
+    "description": "Hiểu hồi quy, phân loại, đánh giá mô hình và xây dựng pipeline với scikit-learn.",
+    "syllabus": [
+      "Hồi quy tuyến tính",
+      "Cây quyết định và rừng ngẫu nhiên",
+      "Đánh giá và chọn mô hình",
+      "Dự án: dự đoán giá nhà"
+    ]
+  },
+  {
+    "id": 11,
+    "title": "Trực quan hóa dữ liệu với Power BI",
+    "instructor": "Lý Khánh Vy",
+    "category": "Dữ liệu & AI",
+    "level": "Trung cấp",
+    "price": 549000,
+    "rating": 4.4,
+    "students": 1700,
+    "hours": 12,
+    "thumb": "data",
+    "description": "Kết nối nguồn dữ liệu, mô hình hóa và thiết kế dashboard cho doanh nghiệp.",
+    "syllabus": [
+      "Kết nối và làm sạch dữ liệu",
+      "Mô hình dữ liệu và DAX",
+      "Thiết kế dashboard",
+      "Dự án: báo cáo bán hàng"
+    ]
+  },
+  {
+    "id": 12,
+    "title": "Deep Learning với PyTorch",
+    "instructor": "Đỗ Hoàng Nam",
+    "category": "Dữ liệu & AI",
+    "level": "Nâng cao",
+    "price": 1190000,
+    "rating": 4.9,
+    "students": 980,
+    "hours": 36,
+    "thumb": "data",
+    "description": "Xây mạng nơ-ron, CNN và transformer bằng PyTorch từ đầu.",
+    "syllabus": [
+      "Tensor và autograd",
+      "Mạng nơ-ron nhiều lớp",
+      "CNN cho nhận dạng ảnh",
+      "Dự án: phân loại ảnh"
+    ]
+  },
+  {
+    "id": 13,
+    "title": "Lập trình Android với Kotlin",
+    "instructor": "Phan Thanh Sơn",
+    "category": "Ứng dụng di động",
+    "level": "Trung cấp",
+    "price": 649000,
+    "rating": 4.5,
+    "students": 2000,
+    "hours": 26,
+    "thumb": "mobile",
+    "description": "Xây ứng dụng Android hiện đại với Kotlin, Jetpack Compose và Room.",
+    "syllabus": [
+      "Kotlin căn bản",
+      "Jetpack Compose",
+      "Lưu trữ với Room",
+      "Dự án: ứng dụng chi tiêu"
+    ]
+  },
+  {
+    "id": 14,
+    "title": "Flutter xây dựng app đa nền tảng",
+    "instructor": "Vũ Ngọc Diệp",
+    "category": "Ứng dụng di động",
+    "level": "Trung cấp",
+    "price": 699000,
+    "rating": 4.7,
+    "students": 2400,
+    "hours": 28,
+    "thumb": "mobile",
+    "description": "Một codebase chạy trên Android và iOS với Dart và Flutter.",
+    "syllabus": [
+      "Dart căn bản",
+      "Widget và layout",
+      "Quản lý trạng thái",
+      "Dự án: ứng dụng đặt đồ ăn"
+    ]
+  },
+  {
+    "id": 15,
+    "title": "React Native từ A đến Z",
+    "instructor": "Tô Minh Triết",
+    "category": "Ứng dụng di động",
+    "level": "Nâng cao",
+    "price": 749000,
+    "rating": 4.6,
+    "students": 1300,
+    "hours": 25,
+    "thumb": "mobile",
+    "description": "Phát triển ứng dụng di động bằng React Native, điều hướng và gọi API.",
+    "syllabus": [
+      "Component native",
+      "React Navigation",
+      "Gọi API và lưu cache",
+      "Phát hành lên cửa hàng ứng dụng"
+    ]
+  },
+  {
+    "id": 16,
+    "title": "Swift & SwiftUI cơ bản",
+    "instructor": "Lương Bảo Châu",
+    "category": "Ứng dụng di động",
+    "level": "Cơ bản",
+    "price": 599000,
+    "rating": 4.4,
+    "students": 900,
+    "hours": 15,
+    "thumb": "mobile",
+    "description": "Bước đầu làm ứng dụng iOS với Swift và SwiftUI.",
+    "syllabus": [
+      "Swift căn bản",
+      "View và modifier",
+      "Danh sách và điều hướng",
+      "Dự án: ứng dụng thời tiết"
+    ]
+  },
+  {
+    "id": 17,
+    "title": "Nguyên lý thiết kế UI",
+    "instructor": "Nguyễn Ánh Dương",
+    "category": "Thiết kế UI/UX",
+    "level": "Cơ bản",
+    "price": 329000,
+    "rating": 4.8,
+    "students": 3100,
+    "hours": 9,
+    "thumb": "design",
+    "description": "Bố cục, màu sắc, chữ và khoảng trắng: nền tảng của giao diện đẹp và dễ dùng.",
+    "syllabus": [
+      "Bố cục và lưới",
+      "Màu sắc và độ tương phản",
+      "Typography",
+      "Bài tập: thiết kế lại một màn hình"
+    ]
+  },
+  {
+    "id": 18,
+    "title": "Figma từ cơ bản đến prototype",
+    "instructor": "Cao Thùy Linh",
+    "category": "Thiết kế UI/UX",
+    "level": "Cơ bản",
+    "price": 399000,
+    "rating": 4.9,
+    "students": 4100,
+    "hours": 11,
+    "thumb": "design",
+    "description": "Thành thạo Figma: frame, auto layout, component và prototype tương tác.",
+    "syllabus": [
+      "Frame và auto layout",
+      "Component và variant",
+      "Prototype tương tác",
+      "Dự án: thiết kế app đặt phòng"
+    ]
+  },
+  {
+    "id": 19,
+    "title": "UX Research và kiểm thử người dùng",
+    "instructor": "Mai Đức Thịnh",
+    "category": "Thiết kế UI/UX",
+    "level": "Trung cấp",
+    "price": 479000,
+    "rating": 4.5,
+    "students": 1200,
+    "hours": 13,
+    "thumb": "design",
+    "description": "Phỏng vấn, khảo sát và kiểm thử khả dụng để ra quyết định thiết kế dựa trên dữ liệu.",
+    "syllabus": [
+      "Lập kế hoạch nghiên cứu",
+      "Phỏng vấn người dùng",
+      "Kiểm thử khả dụng",
+      "Tổng hợp insight"
+    ]
+  },
+  {
+    "id": 20,
+    "title": "Design System cho đội sản phẩm",
+    "instructor": "Hồ Thanh Tâm",
+    "category": "Thiết kế UI/UX",
+    "level": "Nâng cao",
+    "price": 659000,
+    "rating": 4.6,
+    "students": 780,
+    "hours": 14,
+    "thumb": "design",
+    "description": "Xây dựng và vận hành hệ thống thiết kế dùng chung giữa designer và developer.",
+    "syllabus": [
+      "Design token",
+      "Thư viện component",
+      "Tài liệu và quy tắc dùng",
+      "Đồng bộ với code"
+    ]
+  },
+  {
+    "id": 21,
+    "title": "Git & GitHub làm việc nhóm",
+    "instructor": "Châu Gia Huy",
+    "category": "DevOps & công cụ",
+    "level": "Cơ bản",
+    "price": 249000,
+    "rating": 4.8,
+    "students": 5600,
+    "hours": 7,
+    "thumb": "devops",
+    "description": "Branch, merge, pull request và quy trình làm việc nhóm chuyên nghiệp.",
+    "syllabus": [
+      "Commit và lịch sử",
+      "Branch và merge",
+      "Pull request và review",
+      "Giải quyết xung đột"
+    ]
+  },
+  {
+    "id": 22,
+    "title": "Docker cho lập trình viên",
+    "instructor": "Dương Tuấn Kiệt",
+    "category": "DevOps & công cụ",
+    "level": "Trung cấp",
+    "price": 549000,
+    "rating": 4.7,
+    "students": 2600,
+    "hours": 12,
+    "thumb": "devops",
+    "description": "Đóng gói ứng dụng bằng container, Dockerfile và docker compose.",
+    "syllabus": [
+      "Image và container",
+      "Viết Dockerfile",
+      "Docker compose",
+      "Dự án: đóng gói web full-stack"
+    ]
+  },
+  {
+    "id": 23,
+    "title": "CI/CD với GitHub Actions",
+    "instructor": "Kiều Nhã Uyên",
+    "category": "DevOps & công cụ",
+    "level": "Trung cấp",
+    "price": 499000,
+    "rating": 4.5,
+    "students": 1400,
+    "hours": 9,
+    "thumb": "devops",
+    "description": "Tự động hóa build, test và triển khai mỗi khi đẩy code.",
+    "syllabus": [
+      "Workflow cơ bản",
+      "Chạy test tự động",
+      "Triển khai lên hosting",
+      "Bảo mật secrets"
+    ]
+  },
+  {
+    "id": 24,
+    "title": "Kubernetes thực hành",
+    "instructor": "Lâm Quang Vinh",
+    "category": "DevOps & công cụ",
+    "level": "Nâng cao",
+    "price": 899000,
+    "rating": 4.6,
+    "students": 860,
+    "hours": 20,
+    "thumb": "devops",
+    "description": "Triển khai và vận hành ứng dụng trên cụm Kubernetes.",
+    "syllabus": [
+      "Pod, Deployment, Service",
+      "ConfigMap và Secret",
+      "Ingress và mở rộng",
+      "Giám sát và gỡ lỗi"
+    ]
+  }
+]
